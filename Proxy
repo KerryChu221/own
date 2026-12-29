@@ -6,5 +6,10 @@ DOMAIN-SUFFIX,stash.wiki
 #精灵学院
 DOMAIN,api1.0443.org.uk
 
-魔戒
+#魔戒
 DOMAIN,msub.xn--m7r52rosihxm.com
+
+
+#####
+#stash
+DOMAIN-SUFFIX,metric.stash.report
